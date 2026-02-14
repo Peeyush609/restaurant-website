@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="Green Leaf Café | Farm-to-Table Dining Experience">
+    <meta name="description" content="Experience farm-to-table dining at Green Leaf Café. Fresh, organic ingredients, artisan coffee, and exceptional service in a cozy atmosphere.">
+    <meta name="keywords" content="restaurant, café, farm-to-table, organic food, specialty coffee, brunch, dining">
+    <meta name="author" content="Green Leaf Café">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://greenleafcafe.com/">
+    <meta property="og:title" content="Green Leaf Café | Farm-to-Table Dining">
+    <meta property="og:description" content="Experience farm-to-table dining with fresh, organic ingredients and artisan coffee.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://greenleafcafe.com/">
+    <meta property="twitter:title" content="Green Leaf Café | Farm-to-Table Dining">
+    <meta property="twitter:description" content="Experience farm-to-table dining with fresh, organic ingredients and artisan coffee.">
+    
+    <!-- Schema.org Restaurant Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Green Leaf Café",
+        "description": "Farm-to-table dining experience with organic ingredients",
+        "url": "https://greenleafcafe.com",
+        "telephone": "+1-555-123-4567",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Garden Avenue",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94102",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "37.7749",
+            "longitude": "-122.4194"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "07:00",
+                "closes": "22:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Saturday", "Sunday"],
+                "opens": "08:00",
+                "closes": "23:00"
+            }
+        ],
+        "servesCuisine": "Farm-to-table, American, Vegetarian",
+        "priceRange": "$$",
+        "acceptsReservations": "true"
+    }
+    </script>
+    
+    <title>Green Leaf Café | Farm-to-Table Dining Experience</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Green Leaf Café Home">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">Green Leaf</span>
+            </a>
+            
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#gift-card" class="nav-link">Gift Card</a></li>
+                <li><a href="https://order.greenleafcafe.com" class="btn btn-primary nav-cta" target="_blank" rel="noopener noreferrer">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-label="Hero section">
+        <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&h=1080&fit=crop">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-restaurant-interior-with-people-eating-4357.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Farm-to-Table<br>Dining Experience</h1>
+            <p class="hero-tagline">Fresh, organic ingredients crafted into exceptional dishes</p>
+            <a href="#menu" class="btn btn-primary btn-large">View Menu</a>
+        </div>
+        <a href="#menu" class="scroll-indicator" aria-label="Scroll to menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+            </svg>
+        </a>
+    </section>
+
+    <!-- Featured Dishes Section -->
+    <section class="featured" id="menu" aria-labelledby="featured-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="featured-title" class="section-title">Our Signature Dishes</h2>
+                <p class="section-subtitle">Chef's recommendations crafted with love</p>
+            </div>
+            
+            <div class="dishes-grid">
+                <article class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Buddha Bowl with fresh vegetables and quinoa" loading="lazy">
+                        <span class="dish-tag">Vegetarian</span>
+                    </div>
+                    <div class="dish-content">
+                        <h3 class="dish-title">Buddha Bowl</h3>
+                        <p class="dish-description">Quinoa, roasted vegetables, avocado, tahini dressing</p>
+                    </div>
+                </article>
+                
+                <article class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop" alt="Grilled salmon with herb butter" loading="lazy">
+                        <span class="dish-tag">Signature</span>
+                    </div>
+                    <div class="dish-content">
+                        <h3 class="dish-title">Herb-Crusted Salmon</h3>
+                        <p class="dish-description">Wild-caught salmon, lemon butter, seasonal greens</p>
+                    </div>
+                </article>
+                
+                <article class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" alt="Artisan Margherita pizza" loading="lazy">
+                        <span class="dish-tag">Popular</span>
+                    </div>
+                    <div class="dish-content">
+                        <h3 class="dish-title">Margherita Pizza</h3>
+                        <p class="dish-description">San Marzano tomatoes, fresh mozzarella, basil</p>
+                    </div>
+                </article>
+                
+                <article class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400&h=300&fit=crop" alt="Craft cocktails and appetizers" loading="lazy">
+                        <span class="dish-tag">Drinks</span>
+                    </div>
+                    <div class="dish-content">
+                        <h3 class="dish-title">Garden Mojito</h3>
+                        <p class="dish-description">Fresh mint, lime, organic rum, sparkling water</p>
+                    </div>
+                </article>
+                
+                <article class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&h=300&fit=crop" alt="Avocado toast with poached eggs" loading="lazy">
+                        <span class="dish-tag">Brunch</span>
+                    </div>
+                    <div class="dish-content">
+                        <h3 class="dish-title">Avocado Toast</h3>
+                        <p class="dish-description">Sourdough, poached eggs, microgreens, chili flakes</p>
+                    </div>
+                </article>
+                
+                <article class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&h=300&fit=crop" alt="Chocolate lava cake dessert" loading="lazy">
+                        <span class="dish-tag">Dessert</span>
+                    </div>
+                    <div class="dish-content">
+                        <h3 class="dish-title">Lava Cake</h3>
+                        <p class="dish-description">Warm chocolate cake, vanilla ice cream, berries</p>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="featured-cta">
+                <a href="https://order.greenleafcafe.com/menu" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="gallery-title" class="section-title">Our Space & Moments</h2>
+                <p class="section-subtitle">A Leaf experience</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-large">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop" alt="Elegant restaurant interior with ambient lighting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Our Dining Room</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=400&h=300&fit=crop" alt="Fresh organic vegetables on wooden table" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Farm Fresh</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=300&fit=crop" alt="Cozy café corner with plants" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Café Corner</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop" alt="Barista preparing artisan coffee" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Craft Coffee</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=400&h=300&fit=crop" alt="Chef plating dish in kitchen" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Our Kitchen</span>
+                    </div>
+                </div>
+                <!-- <div class="gallery-item gallery-wide">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=300&fit=crop" alt="Outdoor patio seating area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Patio Seating</span>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image gallery lightbox" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery image" id="lightbox-img">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about" aria-labelledby="about-title">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=500&h=600&fit=crop" alt="Our team preparing food with care" loading="lazy">
+                    <div class="about-image-accent"></div>
+                </div>
+                <div class="about-content">
+                    <h2 id="about-title" class="section-title">Our Story</h2>
+                    <p class="about-lead">Born from a passion for sustainable dining</p>
+                    <p>Green Leaf Café was founded in 2015 with a simple mission: to bring farm-to-table dining to our community. We believe that great food starts with great ingredients.</p>
+                    <p>Every dish we serve is crafted with locally-sourced, organic ingredients from farmers we know and trust. Our chef team works closely with regional farms to create seasonal menus that celebrate the best of each harvest.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Years of Service</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50k</span>
+                            <span class="stat-label">Happy Guests</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Organic Ingredients</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Visit Us Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Card Section -->
+    <section class="gift-card" id="gift-card" aria-labelledby="gift-card-title">
+        <div class="container">
+            <div class="gift-card-content">
+                <span class="gift-card-badge">Perfect Gift</span>
+                <h2 id="gift-card-title">Give the Gift of Great Taste</h2>
+                <p>Share the Green Leaf experience with your loved ones. Our gift cards are available in any amount and can be used for dining in, takeout, or our specialty grocery items.</p>
+                <div class="gift-card-buttons">
+                    <a href="https://gift.greenleafcafe.com" class="btn btn-primary btn-large" target="_blank" rel="noopener noreferrer">Purchase Gift Card</a>
+                    <a href="https://gift.greenleafcafe.com/check-balance" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Check Balance</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="contact-title" class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Location</h3>
+                        <p>123 Garden Avenue<br>San Francisco, CA 94102</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Hours</h3>
+                        <p><strong>Mon - Fri:</strong> 7:00 AM - 10:00 PM<br>
+                        <strong>Sat - Sun:</strong> 8:00 AM - 11:00 PM</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Contact</h3>
+                        <p><a href="tel:+15551234567">(555) 123-4567</a><br>
+                        <a href="mailto:hello@greenleafcafe.com">hello@greenleafcafe.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://instagram.com/greenleafcafe" aria-label="Follow us on Instagram" target="_blank" rel="noopener noreferrer">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <a href="https://facebook.com/greenleafcafe" aria-label="Follow us on Facebook" target="_blank" rel="noopener noreferrer">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                            <a href="https://twitter.com/greenleafcafe" aria-label="Follow us on Twitter" target="_blank" rel="noopener noreferrer">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" action="/submit" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="reservation-date">Reservation Date</label>
+                                <input type="date" id="reservation-date" name="reservation-date">
+                            </div>
+                            <div class="form-group">
+                                <label for="reservation-time">Reservation Time</label>
+                                <select id="reservation-time" name="reservation-time">
+                                    <option value="">Select time</option>
+                                    <option value="07:00">7:00 AM</option>
+                                    <option value="07:30">7:30 AM</option>
+                                    <option value="08:00">8:00 AM</option>
+                                    <option value="08:30">8:30 AM</option>
+                                    <option value="09:00">9:00 AM</option>
+                                    <option value="09:30">9:30 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="10:30">10:30 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="11:30">11:30 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="12:30">12:30 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="13:30">1:30 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="14:30">2:30 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="15:30">3:30 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="16:30">4:30 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests">
+                                <option value="1">1 Guest</option>
+                                <option value="2" selected>2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7+">7+ Guests</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="4" required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map -->
+            <div class="contact-map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019266267397!2d-122.41941558468208!3d37.7749292797597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c47b5a56b%3A0x3bfa4f57c9b8e8e1!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1635789012345!5m2!1sen!2sus" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Restaurant location map">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" aria-labelledby="newsletter-title">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 id="newsletter-title">Stay Updated</h2>
+                <p>Subscribe to our newsletter for special offers, seasonal menus, and event announcements.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="newsletter-input-group">
+                        <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo" aria-label="Green Leaf Café Home">
+                        <span class="logo-icon">🌿</span>
+                        <span class="logo-text">Green Leaf</span>
+                    </a>
+                    <p>Farm-to-table dining in the heart of San Francisco.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Reservations</a></li>
+                        <li><a href="#gift-card">Gift Cards</a></li>
+                        <li><a href="https://order.greenleafcafe.com" target="_blank" rel="noopener noreferrer">Order Online</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h3>Hours</h3>
+                    <ul>
+                        <li><strong>Mon - Fri:</strong> 7AM - 10PM</li>
+                        <li><strong>Sat - Sun:</strong> 8AM - 11PM</li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>123 Garden Avenue</li>
+                        <li>San Francisco, CA 94102</li>
+                        <li><a href="tel:+15551234567">(555) 123-4567</a></li>
+                        <li><a href="mailto:hello@greenleafcafe.com">hello@greenleafcafe.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Green Leaf Café. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="/privacy">Privacy Policy</a>
+                    <a href="/terms">Terms of Service</a>
+                    <a href="/accessibility">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
